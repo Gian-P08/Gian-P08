@@ -22,9 +22,10 @@ Here are some ideas to get you started:
 
 I'm a Computer Science / Business Administration (CS/BBA) double degree student at the University of Waterloo.
 
-I'm especially interested in the intersection of software and finance, like quantitative trading and fintech, but I also just enjoy building cool, fun projects.
+I'm especially interested in the intersection of math, software, and finance—from quantitative trading and investing to financial markets and fintech—while still enjoying building cool, fun projects on the side.
 
-Outside of code, I'm into math, soccer, badminton and the occasional anime binge.
+Outside of code, you can find me exploring math problems, playing soccer and badminton, or catching up on anime.
+
 
 ## Contact
 Feel free to connect:)
